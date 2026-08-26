@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beyond The Blue Prints — ASME NIT Silchar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg class="constellation" id="constellation"></svg>
+
+<!-- background mechanical ornaments -->
+<svg class="gear-bg gear-bg-1" viewBox="0 0 100 100"><use href="#gearShape"/></svg>
+<svg class="gear-bg gear-bg-2" viewBox="0 0 100 100"><use href="#gearShape"/></svg>
+<svg class="gear-bg gear-bg-3" viewBox="0 0 100 100"><use href="#gearShape"/></svg>
+
+<!-- reusable gear symbol -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="gearShape" viewBox="0 0 100 100">
+    <path fill="none" stroke="currentColor" stroke-width="4" d="
+      M50 6 L56 6 L58 16 L66 19 L74 13 L80 19 L74 27 L77 35 L87 37 L87 43
+      L77 45 L74 53 L80 61 L74 67 L66 61 L58 64 L56 74 L50 74 L44 74 L42 64
+      L34 61 L26 67 L20 61 L26 53 L23 45 L13 43 L13 37 L23 35 L26 27 L20 19
+      L26 13 L34 19 L42 16 L44 6 Z"/>
+    <circle cx="50" cy="40" r="14" fill="none" stroke="currentColor" stroke-width="4"/>
+  </symbol>
+  <symbol id="boltShape" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3"/>
+    <circle cx="20" cy="20" r="16" fill="currentColor" opacity="0.08"/>
+    <line x1="9" y1="20" x2="31" y2="20" stroke="currentColor" stroke-width="3"/>
+    <line x1="20" y1="9" x2="20" y2="31" stroke="currentColor" stroke-width="3"/>
+  </symbol>
+</svg>
+
+<div class="wrap">
+
+  <header>
+    <div class="medallion-frame">
+      <div class="logo-glow"></div>
+      <svg class="sigil-ring" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="46" fill="none" stroke="var(--gold)" stroke-width="0.6" opacity="0.55"/>
+        <circle cx="50" cy="50" r="36" fill="none" stroke="var(--gold)" stroke-width="0.6" opacity="0.4"/>
+        <g stroke="var(--gold)" stroke-width="0.6" opacity="0.5">
+          <line x1="50" y1="4" x2="50" y2="14"/><line x1="50" y1="86" x2="50" y2="96"/>
+          <line x1="4" y1="50" x2="14" y2="50"/><line x1="86" y1="50" x2="96" y2="50"/>
+          <line x1="18" y1="18" x2="25" y2="25"/><line x1="75" y1="75" x2="82" y2="82"/>
+          <line x1="82" y1="18" x2="75" y2="25"/><line x1="25" y1="75" x2="18" y2="82"/>
+        </g>
+      </svg>
+      <img class="brand-logo" src="asme-logo-transparent.png" alt="ASME NIT Silchar Student Section logo">
+      <svg class="gear-accent gear-accent-a" viewBox="0 0 100 100"><use href="#gearShape"/></svg>
+      <svg class="gear-accent gear-accent-b" viewBox="0 0 100 100"><use href="#gearShape"/></svg>
+    </div>
+    <div class="subtitle">ASME &middot; NIT Silchar Student Section presents</div>
+    <h1>BEYOND THE BLUEPRINT</h1>
+    <p class="lede">Forge a device the world has never held. Give it a myth, an engineer's logic, and — if you dare — a likeness.</p>
+  </header>
+
+  <div class="seam"></div>
+
+  <div class="step-track">
+    <div class="step-node active" id="stepNode1"><span>I</span><label>Participant</label></div>
+    <div class="step-line"><svg class="line-gear" viewBox="0 0 100 100"><use href="#gearShape"/></svg></div>
+    <div class="step-node" id="stepNode2"><span>II</span><label>Entry</label></div>
+  </div>
+
+  <!-- PAGE 1: participant details -->
+  <div class="stage" id="detailsStage">
+    <form class="card" id="detailsForm">
+      <svg class="rivet tl" viewBox="0 0 40 40"><use href="#boltShape"/></svg><svg class="rivet tr" viewBox="0 0 40 40"><use href="#boltShape"/></svg><svg class="rivet bl" viewBox="0 0 40 40"><use href="#boltShape"/></svg><svg class="rivet br" viewBox="0 0 40 40"><use href="#boltShape"/></svg>
+
+      <div class="field">
+        <label for="pName"><svg class="gear-icon" viewBox="0 0 100 100"><use href="#gearShape"/></svg>Full Name</label>
+        <input type="text" id="pName" required maxlength="80" placeholder="e.g. Aritra Bhattacharjee">
+      </div>
+
+      <div class="field">
+        <label for="pScholar"><svg class="gear-icon" viewBox="0 0 100 100"><use href="#gearShape"/></svg>Scholar ID</label>
+        <input type="text" id="pScholar" required maxlength="40" placeholder="e.g. 2211234">
+      </div>
+
+      <div class="field">
+        <label for="pEmail"><svg class="gear-icon" viewBox="0 0 100 100"><use href="#gearShape"/></svg>Gmail ID</label>
+        <input type="text" id="pEmail" required maxlength="100" placeholder="e.g. yourname@gmail.com">
+      </div>
+
+      <div class="submit-row">
+        <button type="submit" class="seal" id="nextBtn"><svg class="btn-gear" viewBox="0 0 100 100"><use href="#gearShape"/></svg>Next: The Entry &rarr;</button>
+        <div class="error-msg" id="detailsError"></div>
+      </div>
+    </form>
+  </div>
+
+  <!-- PAGE 2: competition entry -->
+  <div class="stage hidden" id="formStage">
+    <form class="card" id="deviceForm">
+      <svg class="rivet tl" viewBox="0 0 40 40"><use href="#boltShape"/></svg><svg class="rivet tr" viewBox="0 0 40 40"><use href="#boltShape"/></svg><svg class="rivet bl" viewBox="0 0 40 40"><use href="#boltShape"/></svg><svg class="rivet br" viewBox="0 0 40 40"><use href="#boltShape"/></svg>
+
+      <div class="recap">
+        <div class="recap-row">
+          <div class="recap-item"><span class="recap-label">Name</span><span id="recapName">—</span></div>
+          <div class="recap-item"><span class="recap-label">Scholar ID</span><span id="recapScholar">—</span></div>
+          <div class="recap-item"><span class="recap-label">Gmail</span><span id="recapEmail">—</span></div>
+        </div>
+        <button type="button" class="edit-link" id="backBtn">&larr; Edit Details</button>
+      </div>
+
+      <div class="field">
+        <label for="fDevice"><svg class="gear-icon" viewBox="0 0 100 100"><use href="#gearShape"/></svg>Section 1 &middot; Name of the Fictional Item</label>
+        <input type="text" id="fDevice" required maxlength="100" placeholder="e.g. The Hourglass of Unbroken Vows">
+      </div>
+
+      <div class="field">
+        <label for="fConcept"><svg class="gear-icon" viewBox="0 0 100 100"><use href="#gearShape"/></svg>Section 2 &middot; Technology &amp; Mythical Concept</label>
+        <textarea id="fConcept" required maxlength="3000" placeholder="Explain the fictional technology and the myth or lore behind it — how it works, what powers it, and what it costs to use."></textarea>
+        <div class="hint" id="charCount">0 / 3000</div>
+      </div>
+
+      <div class="field">
+        <label><svg class="gear-icon" viewBox="0 0 100 100"><use href="#gearShape"/></svg>Section 3 &middot; Picture of the Device (optional)</label>
+        <div class="file-drop" id="dropZone">
+          <span>Click to add an image — AI-generated, hand-drawn, or rendered, all welcome</span>
+          <input type="file" id="fImage" accept="image/*">
+        </div>
+        <div id="previewWrap">
+          <img id="previewImg" alt="Preview of the submitted device">
+          <button type="button" id="removeImg">Remove Image</button>
+        </div>
+      </div>
+
+      <div class="submit-row">
+        <button type="submit" class="seal" id="submitBtn"><svg class="btn-gear" viewBox="0 0 100 100"><use href="#gearShape"/></svg>Seal Your Entry</button>
+        <div class="error-msg" id="errorMsg"></div>
+      </div>
+    </form>
+  </div>
+
+  <div class="stage hidden" id="successStage">
+    <div class="card success-card">
+      <svg class="rivet tl" viewBox="0 0 40 40"><use href="#boltShape"/></svg><svg class="rivet tr" viewBox="0 0 40 40"><use href="#boltShape"/></svg><svg class="rivet bl" viewBox="0 0 40 40"><use href="#boltShape"/></svg><svg class="rivet br" viewBox="0 0 40 40"><use href="#boltShape"/></svg>
+      <svg class="seal-svg" viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="52" fill="none" stroke="var(--gold-bright)" stroke-width="2"/>
+        <circle class="inner" cx="60" cy="60" r="40" fill="none" stroke="var(--gold)" stroke-width="1.2"/>
+        <path class="glyph" d="M60 26 L78 54 L70 90 L50 90 L42 54 Z" fill="none" stroke="var(--gold-bright)" stroke-width="1.6"/>
+      </svg>
+      <h2>Your Entry Is Sealed</h2>
+      <p>The Codex has recorded your device. May its myth endure.</p>
+      <button class="again" id="submitAnother">Submit Another Entry</button>
+    </div>
+  </div>
+
+  <div class="stage hidden" id="archiveView">
+    <div class="archive-header">
+      <h2>The Sealed Archive</h2>
+      <div class="archive-actions">
+        <button id="exportBtn">Export JSON</button>
+        <button id="logoutBtn">Log Out</button>
+        <button id="closeArchive">Back to Form</button>
+      </div>
+    </div>
+    <div id="archiveList"></div>
+  </div>
+
+</div>
+
+<footer class="watermark" id="watermarkFooter">
+  <img src="asme-logo-transparent.png" alt="ASME logo">
+  <span>ASME &middot; NIT Silchar Student Section</span>
+</footer>
+
+<button id="archiveToggle" title="Archive">&#9784;</button>
+
+<!-- Firebase SDKs (compat build — simplest for plain script tags) -->
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore-compat.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
